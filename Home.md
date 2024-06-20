@@ -12,5 +12,5 @@ Schema of the PostgresQL database
 ## [API Docs](https://github.com/greenbar91/Capstone-Project/wiki/API-Docs)
 API routes that return JSON, enabling the frontend to access the database via the backend
 
-## Wireframe
+## [Wireframe](https://github.com/greenbar91/Capstone-Project/wiki/Wireframe)
 A rough model of the physical browser design
