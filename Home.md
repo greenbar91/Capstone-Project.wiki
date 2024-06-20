@@ -9,7 +9,7 @@
 ## [Database Schema](https://github.com/greenbar91/Capstone-Project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## API Docs
+## [API Docs](https://github.com/greenbar91/Capstone-Project/wiki/API-Docs)
 API routes that return JSON, enabling the frontend to access the database via the backend
 
 ## Wireframe
