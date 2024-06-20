@@ -6,7 +6,7 @@
 ## [User Stories](https://github.com/greenbar91/Capstone-Project/wiki/User-Stories)
  A list of user stories for each feature along with their corresponding acceptance criteria
 
-## Database Schema
+## [Database Schema](https://github.com/greenbar91/Capstone-Project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
 ## API Docs
