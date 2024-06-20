@@ -1,6 +1,6 @@
 # Welcome to the Capstone-Project wiki!
 
-## Feature List
+## [Feature List](https://github.com/greenbar91/Capstone-Project/wiki/Feature-List)
  Essential features required for the minimum viable product (MVP)
 
 ## User Stories
