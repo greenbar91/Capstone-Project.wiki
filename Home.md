@@ -1,5 +1,6 @@
 # Welcome to the Capstone-Project wiki!
 
+
 ## [Feature List](https://github.com/greenbar91/Capstone-Project/wiki/Feature-List)
  Essential features required for the minimum viable product (MVP)
 
@@ -9,8 +10,7 @@
 ## [Database Schema](https://github.com/greenbar91/Capstone-Project/wiki/Database-Schema)
 Schema of the PostgresQL database
 
-## [API Docs](https://github.com/greenbar91/Capstone-Project/wiki/API-Docs)
-API routes that return JSON, enabling the frontend to access the database via the backend
+
 
 ## [Wireframe](https://github.com/greenbar91/Capstone-Project/wiki/Wireframe)
 A rough model of the physical browser design
