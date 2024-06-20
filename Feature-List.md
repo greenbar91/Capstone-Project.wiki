@@ -5,19 +5,17 @@
 * Logged in users are directed to the home page to begin their fantasy reading/writing experience.
 * Users that log out are directed to the home page.
 
-## 2. Hosting on Render
-
-## 3. Books
+## 2. Books
 * Logged in users will be able to  create, read, update and delete books (update/delete their own books only) that will seamlessly show on the home page
 
-## 4. Reviews
+## 3. Reviews
 * Logged in users will be able to view, create, read, update and delete reviews on books.
 
-## 5. Chapters
+## 4. Chapters
  * Logged in users will be able to view, create, read, update and delete chapters in their books.
 
-## 6. Comments
+## 5. Comments
 * Logged in users will be able to create, read, update and delete comments on a chapter.
 
-## 7. Favorites
+## 6. Favorites
  * Logged in users will be able to favorite/un-favorite books and view them on their favorites page.
