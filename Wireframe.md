@@ -5,10 +5,10 @@
 ![](https://i.imgur.com/m7RcDao.png)
 
 ## Book Details
-![](blob:https://imgur.com/f9869c02-736d-48d2-9052-171b612e857d)
+![](https://i.imgur.com/jWt3lLe.png)
 
 ## Chapter Details
-![](blob:https://imgur.com/129e3fad-a8d5-4ed3-9c3c-8f771677a283)
+![](https://i.imgur.com/WlFNaKf.png)
 
 ## Favorites
 ![](https://i.imgur.com/h0Dtuu7.png)
