@@ -3,7 +3,7 @@
 ## [Feature List](https://github.com/greenbar91/Capstone-Project/wiki/Feature-List)
  Essential features required for the minimum viable product (MVP)
 
-## User Stories
+## [User Stories](https://github.com/greenbar91/Capstone-Project/wiki/User-Stories)
  A list of user stories for each feature along with their corresponding acceptance criteria
 
 ## Database Schema
