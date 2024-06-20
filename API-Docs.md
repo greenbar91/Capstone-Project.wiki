@@ -24,13 +24,13 @@
 
 ## Reviews 
  * User can see all reviews for a book
-    * GET api/books/<int:book_id>/reviews
+    * `GET api/books/<int:book_id>/reviews`
  * User can post a review for a book
-    * POST api/books/<int:book_id>/reviews
+    * `POST api/books/<int:book_id>/reviews`
  * User can update their review
-    * PUT api/books/<int:book_id>/reviews/<int:review_id>
+    * `PUT api/books/<int:book_id>/reviews/<int:review_id>`
  * User can delete their review
-    * DELETE api/books/<int:book_id>/reviews/<int:review_id>
+    * `DELETE api/books/<int:book_id>/reviews/<int:review_id>`
 
 ## Comments 
 * User can view all comments on a chapter
